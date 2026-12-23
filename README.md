@@ -2,8 +2,8 @@
 
 **인저스티스 2** (*Injustice 2 / Legendary Edition*, PC / 스팀)를 위한 **비침습 현대화 한글패치(동적 패치 엔진)**, **단독 실행 GUI 패처**, **번역 비교·수정 에디터**, 그리고 **Font v2 GPU 텍스처 아틀라스 빌드 도구** 프로젝트입니다.
 
-> **👉 최신 버전 한글패치 다운로드: GitHub Releases**  
-> 일반 사용자분들은 Releases에서 **`Injustice2KorPatcher.exe`**(약 1.21 MB, x64) 하나만 내려받아 실행하시면 됩니다.
+> **👉 [최신 버전 한글패치 다운로드 (GitHub Releases)](https://github.com/Yenos451/Injustice-2-Korean-Patch/releases/latest)**  
+> 일반 사용자분들은 위 링크에서 **`Injustice2KorPatcher.exe`**(약 1.21 MB, x64) 하나만 내려받아 실행하시면 됩니다.
 
 ---
 
@@ -38,7 +38,7 @@
 
 ## 설치 및 사용 방법 (일반 사용자)
 
-1. **GitHub Releases**에서 **`Injustice2KorPatcher.exe`**를 내려받아 실행합니다. *(64비트 Windows 기본 `.NET Framework 4.x` 사용, 별도 런타임 불필요)*
+1. [GitHub Releases 페이지](https://github.com/Yenos451/Injustice-2-Korean-Patch/releases/latest)에서 **`Injustice2KorPatcher.exe`**를 내려받아 실행합니다. *(64비트 Windows 기본 `.NET Framework 4.x` 사용, 별도 런타임 불필요)*
 2. Steam 게임 폴더(`Injustice2`)가 자동 감지되면 **`한글 패치 설치 / 업데이트`** 버튼을 클릭합니다.
 3. Steam 라이브러리 → *Injustice 2* 우클릭 → **속성** → **일반** → **시작 옵션**에 아래 문구를 입력합니다.
    ```text
