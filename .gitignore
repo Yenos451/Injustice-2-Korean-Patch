@@ -1,0 +1,34 @@
+# Original / Vanilla game files (NEVER commit copyrighted game assets or binaries)
+Data/
+Vanilla_Files/
+Original_Files/
+
+# Build outputs and temporary artifacts (distribute EXEs via GitHub Releases)
+Build/
+*.exe
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.vanilla_bak
+
+# Unpacked workspace intermediates (re-generated from user's vanilla files)
+Workspace/Config/
+Workspace/Localization/
+Workspace/Proxy/
+Workspace/Font/*.unpacked
+Workspace/Font/*.png
+Workspace/Font/extracted_glyphs/
+Workspace/Translation/hanja_to_hangul_*.json
+
+# OS / IDE / temporary files
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vs/
+bin/
+obj/

@@ -1,0 +1,12 @@
+{
+  "Objects": {
+    "InterpTrackCharacterAudio": "\"캐릭터 오디오 트랙\"",
+    "InterpTrackFoleyGround": "\"폴리 지면 트랙\"",
+    "InterpTrackFrameRateController": "\"프레임 레이트 컨트롤러\"",
+    "InterpTrackGameSpeech": "\"게임 음성 오디오 트랙\"",
+    "InterpTrackLevelVisibility": "\"레벨 표시 여부\"",
+    "InterpTrackRespawnRandomMesh": "\"무작위 메시 생성 트랙\"",
+    "InterpTrackTransition": "\"전환 트랙\"",
+    "NRSCinemaTrackQTE": "\"NRS 퀵타임 이벤트\""
+  }
+}
