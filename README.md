@@ -1,5 +1,10 @@
 # 인저스티스 2 한글패치 — Injustice 2 (PC / Steam)
 
+[![Latest Release](https://img.shields.io/github/v/release/Yenos451/Injustice-2-Korean-Patch?label=Latest%20Release&color=blue)](https://github.com/Yenos451/Injustice-2-Korean-Patch/releases/latest)
+[![Code License: MPL-2.0](https://img.shields.io/badge/License-MPL--2.0-brightgreen.svg)](LICENSE)
+[![Translation License: CC BY-NC-SA 4.0](https://img.shields.io/badge/Translation-CC%20BY--NC--SA%204.0-lightgrey.svg)](Workspace/Translation/LICENSE-TRANSLATION.md)
+[![Font License: SIL OFL 1.1](https://img.shields.io/badge/Font-SIL%20OFL%201.1-orange.svg)](THIRD_PARTY_LICENSES.md)
+
 **인저스티스 2** (*Injustice 2 / Legendary Edition*, PC / 스팀)를 위한 **비침습 현대화 한글패치(동적 패치 엔진)**, **단독 실행 GUI 패처**, **번역 비교·수정 에디터**, 그리고 **Font v2 GPU 텍스처 아틀라스 빌드 도구** 프로젝트입니다.
 
 > **👉 [최신 버전 한글패치 다운로드 (GitHub Releases)](https://github.com/Yenos451/Injustice-2-Korean-Patch/releases/latest)**  
